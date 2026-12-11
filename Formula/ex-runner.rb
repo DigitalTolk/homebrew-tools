@@ -1,26 +1,26 @@
 class ExRunner < Formula
   desc "Runs ex agents (Claude Code, Codex) on this computer"
   homepage "https://github.com/DigitalTolk/ex-runners"
-  version "0.0.3"
+  version "0.0.5"
   license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/DigitalTolk/ex-runners/releases/download/v#{version}/ex-runner-#{version}-darwin-arm64.tar.gz"
-      sha256 "709b5028d5e09be4e3d15b880071900ffe9d82be080ded55d3f9fa10a6daa91d"
+      sha256 "7757335944a0585036a733877fe9be0bb20e0c61f8b921def7ea1026257fff4e"
     else
       url "https://github.com/DigitalTolk/ex-runners/releases/download/v#{version}/ex-runner-#{version}-darwin-amd64.tar.gz"
-      sha256 "4b09866e07dce83652680621b77f3197717d63f83e1b1c87839f771c11777bd1"
+      sha256 "8e514a4c24361c51ee2969f6ceb48b7e2abc0ff14440a221232f92a9bfd6e8ec"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/DigitalTolk/ex-runners/releases/download/v#{version}/ex-runner-#{version}-linux-arm64.tar.gz"
-      sha256 "61598179218ac867890a365943df4af24ad600f925504e513b7ca6e2fe858f4b"
+      sha256 "6901744a7a674a2bc3ff89cdeb6379cb1c56629f2f14b20ffac4c9a2e0fa5b56"
     else
       url "https://github.com/DigitalTolk/ex-runners/releases/download/v#{version}/ex-runner-#{version}-linux-amd64.tar.gz"
-      sha256 "484d040a2f6161eca9991e7159ac44edf3f1c0d23a3b8fc124e9a24aa16e50f5"
+      sha256 "dbe7b719a79f6c4b826a36092d49a42c389b4aff1e993b4b09e4e0796421c3a9"
     end
   end
 
