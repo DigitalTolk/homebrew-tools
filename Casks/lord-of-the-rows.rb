@@ -1,6 +1,6 @@
 cask "lord-of-the-rows" do
-  version "0.2.14"
-  sha256 "158eed6fbb527104dd9044d79c1c3837154f6967d3513e5a2e35c5049a22606b"
+  version "0.2.15"
+  sha256 "ef8fec0d16981729ea4e2fc1d2df4e90952244e8a321fa8b9ff4b854a5c41552"
 
   url "https://github.com/DigitalTolk/Lord-of-the-Rows/releases/download/v#{version}/LordOfTheRows-#{version}-universal.dmg"
   name "Lord of the Rows"
